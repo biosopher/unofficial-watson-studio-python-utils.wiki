@@ -1,4 +1,4 @@
-### Create Credentials For Your WML Instance
+### Save COS credentials to COS_credentials.json
 Follow the steps below:
 
 <p align="center">
