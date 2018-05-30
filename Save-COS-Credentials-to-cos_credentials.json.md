@@ -13,6 +13,11 @@ Follow the steps below:
   <img width=750 src="../raw/master/media/cos-credentials/4-8-cos_create_creds.png?">
 </p>
 
+NOTE: MAKE SURE YOU ENTER THIS EXACT TEXT:
+```
+{"hmac":true}
+```
+
 <p align="center">
   <img width=750 src="../raw/master/media/cos-credentials/9-cos_create_creds.png?">
 </p>
