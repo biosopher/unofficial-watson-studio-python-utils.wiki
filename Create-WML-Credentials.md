@@ -2,15 +2,15 @@
 Follow the steps below:
 
 <p align="center">
-  <img width=750 src="../raw/master/media/wml-credentials/1-3-wml-create_credentials.png">
+  <img width=750 src="../raw/master/media/wml-credentials/1-services-watson_services.png">
 </p>
 
 <p align="center">
-  <img width=750 src="../raw/master/media/wml-credentials/4-wml-view_credentials.png?">
+  <img width=750 src="../raw/master/media/wml-credentials/2-wml-service screen.png?">
 </p>
 
 <p align="center">
-  <img width=750 src="../raw/master/media/wml-create/4-services-add_wml_service.png?">
+  <img width=750 src="../raw/master/media/wml-create/3-5-wml-create_credentials.png?">
 </p>
 
 <p align="center">
@@ -18,9 +18,12 @@ Follow the steps below:
 </p>
 
 <p align="center">
-  <img width=750 src="../raw/master/media/wml-create/6-wml-back_to_studio?">
+  <img width=750 src="../raw/master/media/wml-create/6-wml-view_credentials.png?">
 </p>
 
+<p align="center">
+  <img width=750 src="../raw/master/media/wml-create/7-wml-back_to_studio.png?">
+</p>
 
 
 
