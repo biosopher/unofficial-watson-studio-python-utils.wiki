@@ -2,16 +2,16 @@
 Follow the steps below.
 
 <p align="center">
-  <img width=750 src="../../raw/master/media/wml-create/1-services-watson_services.png">
+  <img width=750 src="../raw/master/media/wml-create/1-services-watson_services.png">
 
 </p>
 
 <p align="center">
-  <img width=750 src="../../raw/master/media/wml-create/2_3-wml-add_service.png?">
+  <img width=750 src="../raw/master/media/wml-create/2_3-wml-add_service.png?">
 </p>
 
 <p align="center">
-  <img width=750 src="../../raw/master/media/wml-create/4-services-add_wml_service.png?">
+  <img width=750 src="../raw/master/media/wml-create/4-services-add_wml_service.png?">
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@ Follow the steps below.
 </p>
 
 <p align="center">
-  <img width=750 src="../../raw/master/media/wml-create/6-wml-back_to_studio?">
+  <img width=750 src="../raw/master/media/wml-create/6-wml-back_to_studio?">
 </p>
 
 
