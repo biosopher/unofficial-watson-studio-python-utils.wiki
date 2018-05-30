@@ -2,23 +2,23 @@
 Follow the steps below.
 
 <p align="center">
-  <img width=750 src="../raw/master/media/wml-create/1-services-watson_services.png">
+  <img width=750 src="../raw/master/media/cos-create/1-cos_create_service.png">
 
 </p>
 
 <p align="center">
-  <img width=750 src="../raw/master/media/wml-create/2_3-wml-add_service.png?">
+  <img width=750 src="../raw/master/media/cos-create/2-3-cos_create_service.png?">
 </p>
 
 <p align="center">
-  <img width=750 src="../raw/master/media/wml-create/4-services-add_wml_service.png?">
+  <img width=750 src="../raw/master/media/cos-create/4-cos_create_service.png?">
 </p>
 
 <p align="center">
-  <img width=750 src="../raw/master/media/wml-create/5-wml-select_service_type.png?">
+  <img width=750 src="../raw/master/media/cos-create/5-6-cos_create_service.png?">
 </p>
 
-Congrats!  You now have an instance of WML.  Proceed to [create your WML credentials](Create-WML-Credentials).
+Congrats!  You now have an instance of COS.  Proceed to [create your COS credentials](Create COS credentials then save to cos_credentials.json).
 
 
 
