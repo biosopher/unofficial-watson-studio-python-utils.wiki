@@ -18,7 +18,7 @@ Follow the steps below.
   <img width=750 src="../raw/master/media/wml-create/5-wml-select_service_type.png?">
 </p>
 
-Congrats!  You now have an instance of WML.  Proceed to the next step of creating your WML credentials.
+Congrats!  You now have an instance of WML.  Proceed to [create your WML credentials](wiki/Create-WML-Credentials).
 
 
 
