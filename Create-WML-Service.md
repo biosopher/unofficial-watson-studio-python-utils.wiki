@@ -15,7 +15,7 @@ Follow the steps below.
 </p>
 
 <p align="center">
-  <img width=750 src="../../raw/master/media/wml-create/5-wml-select_service_type.png?">
+  <img width=750 src="../raw/master/media/wml-create/5-wml-select_service_type.png?">
 </p>
 
 <p align="center">
