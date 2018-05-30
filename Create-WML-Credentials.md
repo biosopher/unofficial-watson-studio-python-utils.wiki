@@ -25,6 +25,7 @@ Follow the steps below:
   <img width=750 src="../raw/master/media/wml-create/7-wml-back_to_studio.png?">
 </p>
 
+Congrats!  You now have an instance of WML.  Proceed to the next step of creating a COS instance.
 
 
 
