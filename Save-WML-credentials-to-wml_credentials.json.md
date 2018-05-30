@@ -21,7 +21,7 @@ Follow the steps below:
   <img width=750 src="../raw/master/media/wml-credentials/7-wml-back_to_studio.png?">
 </p>
 
-Congrats!  You should now have your WML credentials inside [settings/wml_credentials.json](../settings/wml_credentials.json).  Proceed to the next step of [creating a COS instance]().
+Congrats!  You should now have your WML credentials inside [settings/wml_credentials.json](../blob/master/settings/wml_credentials.json).  Proceed to the next step of [creating a COS instance]().
 
 
 
