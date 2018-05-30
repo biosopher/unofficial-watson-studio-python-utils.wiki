@@ -13,7 +13,7 @@ Follow the steps below:
   <img width=750 src="../raw/master/media/cos-credentials/4-8-cos_create_creds.png?">
 </p>
 
-NOTE: Make sure you enter the text below in step 7:
+NOTE: Make sure you enter the exact text below in step 7:
 ```
 {"HMAC":true}
 ```
