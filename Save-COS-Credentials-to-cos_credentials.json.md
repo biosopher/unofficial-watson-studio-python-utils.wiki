@@ -17,7 +17,7 @@ Follow the steps below:
   <img width=750 src="../raw/master/media/cos-credentials/9-cos_create_creds.png?">
 </p>
 
-Congrats!  You should now have your COS credentials inside [settings/cos_credentials.json](../settings/wml_credentials.json).  Proceed to the next step of [????]().
+Congrats!  You should now have your COS credentials inside [settings/cos_credentials.json](../master/settings/cos_credentials.json).  Proceed to the next step of [????]().
 
 
 
