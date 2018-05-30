@@ -1,4 +1,4 @@
-### Create an instance of Watson Machine Learning
+### Create an instance of Cloud Object Storage
 Follow the steps below.
 
 <p align="center">
