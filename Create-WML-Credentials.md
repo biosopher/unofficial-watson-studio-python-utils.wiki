@@ -14,10 +14,6 @@ Follow the steps below:
 </p>
 
 <p align="center">
-  <img width=750 src="../raw/master/media/wml-credentials/5-wml-select_service_type.png?">
-</p>
-
-<p align="center">
   <img width=750 src="../raw/master/media/wml-credentials/6-wml-view_credentials.png?">
 </p>
 
