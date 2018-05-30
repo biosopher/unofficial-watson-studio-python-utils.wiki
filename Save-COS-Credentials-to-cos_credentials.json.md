@@ -13,9 +13,9 @@ Follow the steps below:
   <img width=750 src="../raw/master/media/cos-credentials/4-8-cos_create_creds.png?">
 </p>
 
-NOTE: MAKE SURE YOU ENTER THIS EXACT TEXT:
+NOTE: Make sure you enter the text below in step 7:
 ```
-{"hmac":true}
+{"HMAC":true}
 ```
 
 <p align="center">
