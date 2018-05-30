@@ -1,5 +1,5 @@
-### Create COS credentials then save to cos_credentials.json
-Follow the steps below:
+### Create New Project
+Follow the steps below to create a new project then save the project ID into [settings/project.json](../blob/master/settings/project.json).
 
 <p align="center">
   <img width=750 src="../raw/master/media/cos-credentials/1-cos_create_creds.png">
