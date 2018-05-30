@@ -18,7 +18,7 @@ Follow the steps below.
   <img width=750 src="../raw/master/media/cos-create/5-6-cos_create_service.png?">
 </p>
 
-Congrats!  You now have an instance of COS.  Proceed to [create your COS credentials](Create COS credentials then save to cos_credentials.json).
+Congrats!  You now have an instance of COS so proceed to [create your COS credentials](Save-COS-Credentials-to-cos_credentials.json).
 
 
 
