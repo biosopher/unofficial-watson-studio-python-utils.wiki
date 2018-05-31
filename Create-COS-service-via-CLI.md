@@ -6,4 +6,4 @@ Follow the steps below to create an instance of Cloud Object Storage using the W
 
 ***Step 3:*** Create credentials for your COS instance: `bx resource service-key-create "name_for_your_credentials" Manager --instance-name "your_cos_name" --parameters '{"HMAC":true}'`
 
-***Step 4:*** Paste your credentials into [cos_credentials.json](settings/cos_credentials.json)
+***Step 4:*** Paste your credentials into [cos_credentials.json](../blob/master/settings/cos_credentials.json)
