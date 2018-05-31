@@ -2,12 +2,10 @@
 The WML Python library and plugin lets you submit training runs and experiments, deploy models plus view information about any jobs that you have in process.
 
 ***Step 1:*** Install the WML library: `pip install watson-machine-learning-client`
-
 ***Step 2:*** Download and install the WML plugin: `bx plugin install machine-learning`
 
 ### Mac procedure for exporting WML credentials (Windows below)
 ***Step 3:*** Create a file called wml_setup.bat.
-
 ***Step 4:*** Copy your credentials into the file as here: 
 ```
 @ECHO OFF
@@ -16,7 +14,6 @@ SET ML_INSTANCE=xxxxxxxxx
 SET ML_USERNAME=xxxxxxxx
 SET ML_PASSWORD=xxxxxxxx
 ```
-
 ***Step 5:*** Execute your shell file: `wml_setup.bat`
 
 ***Step 6:*** Test that your WML plugin is properly setup: `bx ml list training-runs`
