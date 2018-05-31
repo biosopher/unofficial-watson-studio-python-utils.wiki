@@ -1,6 +1,6 @@
 Follow the steps below to create an instance of Cloud Object Storage using the Watson Machine Learning (WML) CLI.
 
-***Step 1:*** [Setup your IBM Cloud developer tools](wiki/Setup-your-IBM-Cloud-developer tools)
+***Step 1:*** [Setup your IBM Cloud developer tools](wiki/Setup-your-IBM-Cloud-developer-tools)
 
 ***Step 2:*** List your IBM Cloud resources `bx resource service-instances`, then find your COS service instance.
 
