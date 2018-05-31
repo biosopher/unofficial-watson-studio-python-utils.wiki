@@ -5,7 +5,7 @@ The WML Python library and plugin lets you submit training runs and experiments,
 
 ***Step 2:*** Download and install the WML plugin: `bx plugin install machine-learning`
 
-### Mac procedure for exporting WML credentials (Windows below)
+### Mac procedure for exporting WML credentials _(Windows below)_
 ***Step 3:*** Create a file called `wml_setup.sh`.
 
 ***Step 4:*** Copy your credentials into the file as here: 
