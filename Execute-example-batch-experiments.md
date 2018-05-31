@@ -4,7 +4,7 @@ Examples are provided below of executing batch experiments against the Fashion M
 [Fashion-MNIST](https://github.com/zalandoresearch/fashion-mnist) is a dataset provided by Zalando of clothing images. It is intended to serve as a direct drop-in replacement for the original MNIST dataset for benchmarking ML algorithms. It shares the same image size and structure of training and testing splits. - consisting of a training set of 60,000 examples and a test set of 10,000 examples. Each example is a 28x28 grayscale image, associated with a label from 10 classes.
 
 <p align="center">
-  <img width=500 src="../blob/master/media/fashion-mnist.png?">
+  <img width=500 src="../raw/master/media/fashion-mnist.png?">
 </p>
 
 
