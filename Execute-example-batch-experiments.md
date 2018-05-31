@@ -11,8 +11,9 @@ The examples below show how to execute batch experiments on a CNN written in Ker
   <img width=700 src="../raw/master/media/cnn_in_keras.png?">
 </p>
 
-Step 1. [Setup your training data and execute a basic experiment](Setup-your-training-data-and-execute-a-basic-experiment)
+### And finally...the experiments!!!
+***Experiment 1 plus setup:*** [Setup your training data and execute a basic experiment](Setup-your-training-data-and-execute-a-basic-experiment)
 
-Step 2. [Execute a random grid search](Execute-a-random-grid-search)
+***Experiment 2:*** [Execute a random grid search](Execute-a-random-grid-search)
 
-Step 3. [Execute an RBFOpt HPO experiment](Execute-an-RBFOpt-HPO-experiment)
+***Experiment 3:*** [Execute an RBFOpt HPO experiment](Execute-an-RBFOpt-HPO-experiment)
