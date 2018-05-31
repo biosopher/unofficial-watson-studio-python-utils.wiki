@@ -1,5 +1,4 @@
-### Create an instance of Cloud Object Storage
-Follow the steps below.
+Follow the steps below to create an instance of Cloud Object Storage
 
 <p align="center">
   <img width=750 src="../raw/master/media/cos-create/1-cos_create_service.png">
