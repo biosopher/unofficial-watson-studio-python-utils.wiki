@@ -11,8 +11,7 @@ The examples below show how to execute batch experiments on a CNN written in Ker
   <img width=700 src="../raw/master/media/cnn_in_keras.png?">
 </p>
 
-Step 1. [Setup your training data and execute a basic experiment](Setup-your-training-data-and-execute-a-basic-
-experiment)
+Step 1. [Setup your training data and execute a basic experiment](Setup-your-training-data-and-execute-a-basic-experiment)
 
 Step 2. [Execute a random grid search](Execute-a-random-grid-search)
 
