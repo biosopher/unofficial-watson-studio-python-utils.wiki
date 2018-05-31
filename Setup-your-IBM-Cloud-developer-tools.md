@@ -1,4 +1,4 @@
-***Step 1:*** [Download and install the IBM Cloud Developer Tools](https://console.bluemix.net/docs/cli/index.html#overview)
+***Step 1:*** [Download and install the IBM Cloud developer tools](https://console.bluemix.net/docs/cli/index.html#overview)
 
 ***Step 2:*** Login to IBM Cloud.  Customers should use `bx login` while IBM employees use `bx login -sso`.
 
