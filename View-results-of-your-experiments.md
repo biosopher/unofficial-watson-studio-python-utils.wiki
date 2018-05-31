@@ -14,10 +14,10 @@ Download your training run’s logs from COS
 View your experiment results in Watson Studio.  They will appear as below as long as you correctly logged your metrics using TensorBoard
 
 <p align="center">
-  <img width=400 src="../raw/master/media/experiment-home.png?">
+  <img width=700 src="../raw/master/media/experiment-home.png?">
 </p>
 
 <p align="center">
-  <img width=400 src="../raw/master/media/experiment-graphs.png?">
+  <img width=700 src="../raw/master/media/experiment-graphs.png?">
 </p>
 
