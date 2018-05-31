@@ -8,4 +8,4 @@ Follow the steps below to create an instance of Cloud Object Storage using the W
 
 ***Step 4:*** View the new credentials: `cf service-key "your_wml_instance" credentials_name_from_above`
 
-***Step 5:*** Paste your credentials into [wml_credentials.json](settings/wml_credentials.json)
+***Step 5:*** Paste your credentials into [wml_credentials.json](../blob/master/settings/wml_credentials.json)
