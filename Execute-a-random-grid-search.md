@@ -6,7 +6,7 @@ See also: “Random search for hyperparameter optimization” by Bergstra and Be
 
 ***Step 1:*** Execute a random search using 10 training runs to explore a hyperparameter space
 
-`python run_random_search.py`
+`python `[run_random_search.py](../blob/master/scripts/run_random_search.py)
 
 ***Step 2:*** Append a training run guid to this command to monitor progress
 
