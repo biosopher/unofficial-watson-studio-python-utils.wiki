@@ -1,11 +1,9 @@
-### The surprising effectiveness of Random Search
-Bergstra and Bengio showed that, in surprisingly many instances, random search performs about as well as grid search. For any distribution over a sample space with a finite maximum, the maximum of 60 random observations lies within the top 5% of the true maximum, with 95% probability.
-- From http://www.cnblogs.com/yymn/p/4536740.html 
+### RBFOpt HPO
+Hyperparameter Optimization (HPO) automatically search potential Hyperparameters by comparing model performance for metrics of interest. [Watson Studio's HPO facility](https://datascience.ibm.com/docs/content/analyze-data/ml_dlaas_hpo.html) provides the RBFOpt algorithm similar to Bayesian Optimization. But whereas Bayesian Optimization fits a Gaussian model, RBFOpts fits a radial basis function model. The underlying optimization software is open source and available here: 
+[RbfOpt: A blackbox optimization library in Python](https://github.com/coin-or/rbfopt)
 
-See also: “Random search for hyperparameter optimization” by Bergstra and Bengio
-
-*** Step 1:*** Execute a random search using 10 training runs to explore a hyperparameter space
-`python run_random_search.py`
+*** Step 1:*** Execute RBFOpt using 25 training runs to explore a hyperparameter space
+`python run_rbfopt_hpo.py`
 
 *** Step 2:*** Append a training run guid to this command to monitor progress
 `bx ml monitor training-runs TRAINING-RUN-GUID`
