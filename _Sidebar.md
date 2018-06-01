@@ -6,14 +6,14 @@
 2. Create services
 
 - [COS via CLI](Create-COS-service-via-CLI)
-- [COS via UI](Create-COS-service-via-UI
+- [COS via UI](Create-COS-service-via-UI)
 - [WML via CLI](Create-WML-service-via-CLI)
 - [WML via UI](Create-WML-service-via-UI)
 
 3. Update Credentials
-A. [cos_credentials.json](Save-COS-Credentials-to-cos_credentials.json)
-B. [wml_credentials.json](Save-WML-credentials-to-wml_credentials.json)
-C. [project.json](Create-new-project-then-save-the-project-id)
+- [cos_credentials.json](Save-COS-Credentials-to-cos_credentials.json)
+- [wml_credentials.json](Save-WML-credentials-to-wml_credentials.json)
+- [project.json](Create-new-project-then-save-the-project-id)
 
 4. Execute Experiments
 - [Setup data and basic experiment](Execute-example-batch-experiments)
