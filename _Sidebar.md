@@ -1,14 +1,12 @@
 1. Install Tooling
-- [IBM Cloud developer tools](Setup-your-IBM-Cloud-developer-tools)
-- [COS Python library and CLI](Install-COS-Python-library-and-CLI)
-- [WML's tooling](Install-WML's-tooling)
+- [Install IBM Cloud developer tools](Setup-your-IBM-Cloud-developer-tools)
+- [Install COS Python library and CLI](Install-COS-Python-library-and-CLI)
+- [Install WML's tooling](Install-WML's-tooling)
 
 2. Create services
 
-- [COS via CLI](Create-COS-service-via-CLI)
-- [COS via UI](Create-COS-service-via-UI)
-- [WML via CLI](Create-WML-service-via-CLI)
-- [WML via UI](Create-WML-service-via-UI)
+- [Install COS via CLI](Create-COS-service-via-CLI) or [install COS via UI](Create-COS-service-via-UI)
+- [Install WML via CLI](Create-WML-service-via-CLI) or [install WML via UI](Create-WML-service-via-UI)
 
 3. Update Credentials
 - [cos_credentials.json](Save-COS-Credentials-to-cos_credentials.json)
