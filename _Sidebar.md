@@ -1,41 +1,26 @@
-Home
+1. Install Tooling
+- [IBM Cloud developer tools](Setup your IBM Cloud developer tools)
+- [COS Python library and CLI](Install COS Python library and CLI)
+- [WML's tooling](Install WML's tooling)
 
-Create service
+2. Create services
 
-1. [COS via CLI](Create COS service via CLI)
-2. [COS via UI](Create COS service via UI
-3. [WML via CLI](Create WML service via CLI)
-4. [WML via UI](Create WML service via UI)
+- [COS via CLI](Create COS service via CLI)
+- [COS via UI](Create COS service via UI
+- [WML via CLI](Create WML service via CLI)
+- [WML via UI](Create WML service via UI)
 
-Tooling
-- IBM Cloud developer tools
-- COS Python library and CLI
-- WML's tooling
+3. Update Credentials
+A. [cos_credentials.json](Save COS Credentials to cos_credentials.json)
+B. [wml_credentials.json](Save WML credentials to wml_credentials.json)
+C. [project.json](Create new project then save the project id)
 
-Settings Files
-- cos_credentials.json
-- project.json
-- wml_credentials.json
-
-Experiments
-- Setup data and basic experiment
-- Execute a random grid search
-- Execute an RBFOpt HPO experiment
+4. Execute Experiments
+- [Setup data and basic experiment](Execute example batch experiments)
+- [Execute a random grid search](Execute a random grid search)
+- [Execute an RBFOpt HPO experiment](Execute an RBFOpt HPO experiment)
 
 Useful Resources
-- How to access TensorBoard
-- Useful COS CLI commands
-- View results of your experiments
-
-
-
-Create new project then save the project id
-Execute a random grid search
-Execute an RBFOpt HPO experiment
-Execute example batch experiments
-How to access TensorBoard
-Install COS Python library and CLI
-Install WML's tooling
-Save COS Credentials to cos_credentials.json
-Save WML credentials to wml_credentials.json
-Setup your IBM Cloud developer tools
+- [How to access TensorBoard](How to access TensorBoard)
+- [Useful COS CLI commands](Useful-COS-CLI-commands)
+- [View results of your experiments](View-results-of-your-experiments)
