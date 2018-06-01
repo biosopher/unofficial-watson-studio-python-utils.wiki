@@ -3,7 +3,7 @@ Hyperparameter Optimization (HPO) automatically search potential Hyperparameters
 [RbfOpt: A blackbox optimization library in Python](https://github.com/coin-or/rbfopt)
 
 ***Step 1:*** Execute RBFOpt using 25 training runs to explore a hyperparameter space
-`python `[run_rbfopt_hpo.py](../run_rbfopt_hpo.py)
+`python `[run_rbfopt_hpo.py](../blob/master/scripts/run_rbfopt_hpo.py)
 
 ***Step 2:*** Append a training run guid to this command to monitor progress
 `bx ml monitor training-runs TRAINING-RUN-GUID`
