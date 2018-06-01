@@ -1,5 +1,6 @@
 Home
 Create service
+[home](/home#here)
 - COS via CLI
 - COS via UI
 - WML via CLI
