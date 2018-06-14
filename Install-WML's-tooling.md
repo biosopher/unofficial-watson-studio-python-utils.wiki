@@ -1,7 +1,7 @@
 ### Install WML Python library and plugin for the IBM Cloud CLI
 The WML Python library and plugin lets you submit training runs and experiments, deploy models plus view information about any jobs that you have in process.
 
-***Step 1:*** Ensure you are using Python 3.5+.  We also recommend that you use a package and environments management tool like [Conda](https://conda.io/docs/user-guide/getting-started.html).
+***Step 1:*** Ensure you are using Python 3.5+.  We also recommend that you use a [package and environments management tool like Conda](https://conda.io/docs/user-guide/getting-started.html).
 
 ***Step 2:*** Install the WML library: `pip install watson-machine-learning-client`
 
