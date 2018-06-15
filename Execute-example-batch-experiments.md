@@ -1,10 +1,12 @@
 The examples below show how to execute batch experiments on a CNN written in Keras using the the Fashion MNIST dataset.
 
-***Experiment 1 plus setup:*** [Setup your training data and execute a basic experiment](Setup-your-training-data-and-execute-a-basic-experiment)
+***Step 1:*** Go to the /scripts directory in the folder that you dowloaded this repository to.
 
-***Experiment 2:*** [Execute a random grid search](Execute-a-random-grid-search)
+***Step 2:*** [Setup your training data and execute a basic experiment](Setup-your-training-data-and-execute-a-basic-experiment)
 
-***Experiment 3:*** [Execute an RBFOpt HPO experiment](Execute-an-RBFOpt-HPO-experiment)
+***Step 3:*** [Execute a random grid search](Execute-a-random-grid-search)
+
+***Step 4:*** [Execute an RBFOpt HPO experiment](Execute-an-RBFOpt-HPO-experiment)
 
 ***Dataset: Fashion MNIST***
 [Fashion-MNIST](https://github.com/zalandoresearch/fashion-mnist) is a dataset provided by Zalando of clothing images. It is intended to serve as a direct drop-in replacement for the original MNIST dataset for benchmarking ML algorithms. It shares the same image size and structure of training and testing splits. - consisting of a training set of 60,000 examples and a test set of 10,000 examples. Each example is a 28x28 grayscale image, associated with a label from 10 classes.
