@@ -2,7 +2,8 @@ The examples below show how to execute batch experiments on a CNN written in Ker
 
 ***Step 1:*** Go to the /scripts directory in the folder that you dowloaded this repository to.
 
-***Step 2:*** Upload Fashion MNIST to your Cloud Object Storage with `python` [prepare_fashion_mnist_data.py](../blob/master/scripts/prepare_fashion_mnist_data.py)
+***Step 2:*** Create your Cloud Object Storage buckets and upload the Fashion MNIST data
+by executing `python` [prepare_fashion_mnist_data.py](../blob/master/scripts/prepare_fashion_mnist_data.py)
 
 ***Step 3:*** [Setup your training data and execute a basic experiment](Setup-your-training-data-and-execute-a-basic-experiment)
 
