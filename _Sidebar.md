@@ -5,10 +5,10 @@
 
 2. Create services
 
-- [COS via CLI](Create-COS-service-via-CLI)
-- [COS via UI](Create-COS-service-via-UI)
-- [WML via CLI](Create-WML-service-via-CLI)
+- [WML via IBM Cloud CLI](Create-WML-service-via-CLI)
 - [WML via UI](Create-WML-service-via-UI)
+- [COS via IBM Cloud CLI](Create-COS-service-via-CLI)
+- [COS via UI](Create-COS-service-via-UI)
 
 3. Update Credentials
 - [cos_credentials.json](Save-COS-Credentials-to-cos_credentials.json)
