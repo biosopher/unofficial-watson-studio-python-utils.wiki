@@ -13,8 +13,6 @@ You will now create an experiment exploring two variations of a neural network: 
 
 `bx ml monitor experiments EXPERIMENT-ID EXPERIMENT-RUN-ID`
 
-***Step 4*** View status of your training run
-`bx ml show training-runs TRAINING-RUN-GUID`
+***Step 4*** View status of your training run: `bx ml show training-runs TRAINING-RUN-GUID`
 
-***Step 5:*** View all training runs
-`bx ml list training-runs`
+***Step 5*** View all training runs: `bx ml list training-runs`
