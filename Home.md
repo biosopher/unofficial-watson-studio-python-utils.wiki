@@ -7,8 +7,8 @@ The best starting point is [this repository's home page](../blob/master/README.m
 
 2. Create services
 
-- [Install COS via CLI](Create-COS-service-via-CLI) or [install COS via UI](Create-COS-service-via-UI)
-- [Install WML via CLI](Create-WML-service-via-CLI) or [install WML via UI](Create-WML-service-via-UI)
+- [Create Cloud Object Storage instance (COS) via CLI](Create-COS-service-via-CLI) or [via IBM Cloud's UI](Create-COS-service-via-UI)
+- [Create Watson Machine Learning instance (WML) via CLI](Create-WML-service-via-CLI) or [or via IBM Cloud's UI](Create-WML-service-via-UI)
 
 3. Update Credentials
 - [cos_credentials.json](Save-COS-Credentials-to-cos_credentials.json)
