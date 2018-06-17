@@ -2,7 +2,7 @@ The best starting point is [this repository's home page](../blob/master/README.m
 
 1. Install Tooling
 - [Install IBM Cloud developer tools](Setup-your-IBM-Cloud-developer-tools)
-- [Install COS Python library and CLI](Install-COS-Python-library-and-CLI)
+- [Install COS Python library](Install-COS-Python-library)
 - [Install WML's tooling](Install-WML's-tooling)
 
 2. Create services
@@ -22,5 +22,6 @@ The best starting point is [this repository's home page](../blob/master/README.m
 
 Useful Resources
 - [How to access TensorBoard](How-to-access-TensorBoard)
+- [Install COS CLI](Install COS CLI)
 - [Useful COS CLI commands](Useful-COS-CLI-commands)
 - [View results of your experiments](View-results-of-your-experiments)
