@@ -2,8 +2,8 @@ The best starting point is [this repository's home page](../blob/master/README.m
 
 1. Install Tooling
 - [Install IBM Cloud developer tools](Setup-your-IBM-Cloud-developer-tools)
+- [Install Watson Machine Learning's tooling](Install-WML's-tooling)
 - [Install Python client for Cloud Object Storage](Install-Python-client-for-Cloud-Object-Storage)
-- [Install WML's tooling](Install-WML's-tooling)
 
 2. Create services
 
