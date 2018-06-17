@@ -22,6 +22,6 @@ The best starting point is [this repository's home page](../blob/master/README.m
 
 Useful Resources
 - [How to access TensorBoard](How-to-access-TensorBoard)
-- [Install COS CLI](Install COS CLI)
+- [Install COS CLI](Install-COS-CLI)
 - [Useful COS CLI commands](Useful-COS-CLI-commands)
 - [View results of your experiments](View-results-of-your-experiments)
