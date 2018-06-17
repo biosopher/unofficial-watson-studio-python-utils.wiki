@@ -1,6 +1,6 @@
 1. Install Tooling
 - [IBM Cloud developer tools](Setup-your-IBM-Cloud-developer-tools)
-- [COS Python library and CLI](Install-COS-Python-library-and-CLI)
+- [COS Python library](Install-COS-Python-library)
 - [WML's tooling](Install-WML's-tooling)
 
 2. Create services
