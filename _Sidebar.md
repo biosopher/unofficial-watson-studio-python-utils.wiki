@@ -16,9 +16,9 @@
 - [project.json](Create-new-project-then-save-the-project-id)
 
 4. Execute Experiments
-- [Setup data and basic experiment](Execute-example-batch-experiments)
-- [Execute a random grid search](Execute-a-random-grid-search)
-- [Execute an RBFOpt HPO experiment](Execute-an--HPO-experiment)
+- [Basic experiment with two training runs](Execute-a-basic-experiment-with-two-training-runs)
+- [Random grid search with shared experiment .zip](Execute-a-random-grid-search)
+- [RBFOpt Hyperparameter Optimization](Execute-an--HPO-experiment)
 
 Useful Resources
 - [How to access TensorBoard](How-to-access-TensorBoard)
