@@ -22,5 +22,6 @@
 
 Useful Resources
 - [How to access TensorBoard](How-to-access-TensorBoard)
+- [Install COS CLI](Install-COS-CLI)
 - [Useful COS CLI commands](Useful-COS-CLI-commands)
 - [View results of your experiments](View-results-of-your-experiments)
