@@ -16,3 +16,5 @@ You will now create an experiment exploring two variations of a neural network: 
 ***Step 4*** View status of your training run: `bx ml show training-runs TRAINING-RUN-GUID`
 
 ***Step 5*** View all training runs: `bx ml list training-runs`
+
+In the next experiment, you will use a single experiment .zip file but dynamically send custom hyperparameters to each training run.  For that experiment, you will [execute a random grid search](Execute-a-random-grid-search).
