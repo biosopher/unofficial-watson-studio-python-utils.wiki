@@ -10,7 +10,7 @@ The examples below show how to execute batch experiments on a CNN written in Ker
 </p>
 
 ***Step 2:*** Create your Cloud Object Storage buckets and upload the Fashion MNIST data
-by executing `python` [prepare_fashion_mnist_data.py](../blob/master/scripts/prepare_fashion_mnist_data.py)
+by executing: "`python` [prepare_fashion_mnist_data.py](../blob/master/scripts/prepare_fashion_mnist_data.py)"
 
 Two buckets have now been created in your Cloud Object Storage.  The Fashion MNIST dataset has now been uploaded to your `data` bucket and a results bucket was created to store results of from your Experiments.  To see the buckets that were created, view your [project.json](../blob/master/settings/project.json)
 
