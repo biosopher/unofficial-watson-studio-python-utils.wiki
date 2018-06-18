@@ -4,7 +4,9 @@ Bergstra and Bengio showed that, in surprisingly many instances, random search p
 
 See also: “Random search for hyperparameter optimization” by Bergstra and Bengio
 
-***Step 1:*** Create a random search  of 10 training runs by executing: "`python `[run_random_search.py](../blob/master/scripts/run_random_search.py)"
+***Step 1:*** Create a random search  of 5 training runs by executing: "`python `[run_random_search.py](../blob/master/scripts/run_random_search.py)"
+
+The default is limited to 5 training runs and only 10 epochs to prevent overusing your GPU compute.  However to really determine the optimal hyperparameters, you should create 60 runs with random hyperparameters and train for 25 epochs each.
 
 ***Step 2:*** Append a training run guid to this command to monitor progress
 
