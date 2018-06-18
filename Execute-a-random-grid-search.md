@@ -4,9 +4,7 @@ Bergstra and Bengio showed that, in surprisingly many instances, random search p
 
 See also: “Random search for hyperparameter optimization” by Bergstra and Bengio
 
-***Step 1:*** Execute a random search using 10 training runs to explore a hyperparameter space
-
-`python `[run_random_search.py](../blob/master/scripts/run_random_search.py)
+***Step 1:*** Create a random search  of 10 training runs by executing: "`python `[run_random_search.py](../blob/master/scripts/run_random_search.py)"
 
 ***Step 2:*** Append a training run guid to this command to monitor progress
 
