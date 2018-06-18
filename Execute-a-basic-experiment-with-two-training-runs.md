@@ -3,7 +3,7 @@ You will now create an experiment exploring two variations of a neural network: 
 - [fashion_mnist_dropout_0.4.zip](../master/scripts/experiment_zips/fashion_mnist_dropout_0.4.zip)
 - [fashion_mnist_dropout_0.6.zip](../master/scripts/experiment_zips/fashion_mnist_dropout_0.6.zip)
 
-***Step 1*** Run experiment: `python` [run_basic_experiment.py](../blob/master/scripts/run_basic_experiment.py)
+***Step 1*** Run experiment: "`python` [run_basic_experiment.py](../blob/master/scripts/run_basic_experiment.py)"
 
 ***Step 2*** You can monitor the progress of each training run's progress using the following command.  Replace `TRAINING-RUN-GUID` with the actual guid for your training run.  Guid's take the form of `training-xxxxxx`: 
 
