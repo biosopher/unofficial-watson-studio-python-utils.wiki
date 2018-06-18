@@ -4,7 +4,7 @@ Hyperparameter Optimization (HPO) automatically search potential Hyperparameters
 
 ***Step 1:*** Run RBFOpt using 5 training runs by exeucting: `python `[run_rbfopt_hpo.py](../blob/master/scripts/run_rbfopt_hpo.py)
 
-The default is limited to 5 training runs and only 10 epochs to prevent overusing your GPU compute.  However to really determine the optimal hyperparameters, you should train 60 for 60 runs at 25 epochs each.
+This default experiment is limited to 5 training runs and only 10 epochs to prevent overusing your GPU compute.  However to really determine the optimal hyperparameters, you should train 60 for 60 runs at 25 epochs each.
 
 ***Step 2:*** Append a training run guid (e.g. "training-xxxxx") to this command to monitor progress
 `bx ml monitor training-runs TRAINING-RUN-GUID`
