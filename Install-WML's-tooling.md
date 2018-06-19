@@ -13,6 +13,7 @@ The WML Python library and plugin lets you submit training runs and experiments,
 ***Step 5 (Mac/Linux):*** Copy your credentials into the file as here: 
 ```
 #!/bin/bash
+export ML_ENV=https://ibm-watson-ml.mybluemix.net
 export ML_INSTANCE=xxxxxxxxx
 export ML_USERNAME=xxxxxxxx
 export ML_PASSWORD=xxxxxxxx
