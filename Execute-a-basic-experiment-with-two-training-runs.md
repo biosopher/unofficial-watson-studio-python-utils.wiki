@@ -1,7 +1,7 @@
 You will now create an experiment exploring two variations of a neural network: all dropout layers at either 40% or 60% (`dropout = 0.4` or `dropout = 0.6`):
 
-- [fashion_mnist_dropout_0.4.zip](../master/scripts/experiment_zips/fashion_mnist_dropout_0.4.zip)
-- [fashion_mnist_dropout_0.6.zip](../master/scripts/experiment_zips/fashion_mnist_dropout_0.6.zip)
+- [dropout_0.4.zip](../master/scripts/experiment_zips/dropout_0.4.zip)
+- [dropout_0.6.zip](../master/scripts/experiment_zips/dropout_0.6.zip)
 
 ***Step 1*** Run experiment: "`python` [run_basic_experiment.py](../blob/master/scripts/run_basic_experiment.py)"
 
