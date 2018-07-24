@@ -17,7 +17,7 @@ Follow the steps below to create a new project then save the project ID into [se
   <img width=750 src="../raw/master/media/project/9-project.png?">
 </p>
 
-Congrats!  You should now have a project ID stores inside [settings/project.json](../blob/master/settings/project.json).  Proceed to the next step of [executing batch experiments](../../wiki/Execute-example-batch-experiments).
+Congrats!  You should now have a project ID stores inside [settings/project.json](../blob/master/settings/project.json).  Proceed to the next step of [executing batch experiments](Execute-example-batch-experiments).
 
 
 
