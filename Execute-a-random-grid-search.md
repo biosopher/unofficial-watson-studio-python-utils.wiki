@@ -8,6 +8,8 @@ See also: “Random search for hyperparameter optimization” by Bergstra and Be
 
 The default is limited to 5 training runs and only 10 epochs to prevent overusing your GPU compute.  However to really determine the optimal hyperparameters, you should create 60 runs with random hyperparameters and train for 25 epochs each.
 
+****TensorFlow or PyTorch:**** By default, the experiment will be executed using TensorFlow.  However you can change the variable `isPyTorch = True` to execute PyTorch.
+
 ***Step 2:*** Append a training run guid to this command to monitor progress
 
 `bx ml monitor training-runs TRAINING-RUN-GUID`
